@@ -9,7 +9,7 @@ docs/
   README.md        # 索引，脚本生成
   specs/           # 功能与需求：一个功能一个文件，长期保留
   architecture.md  # 架构现状
-  plans/           # 进行中的计划，做完并入 spec 后删除
+  plans/           # 进行中的计划和任务清单，做完并入 spec 后删除
   decisions/       # 决策记录，NNNN-标题.md，写完不改
 ```
 
@@ -86,4 +86,5 @@ node scripts/check-docs.mjs --audit   # 列出所有 .md 及其位置是否合�
 
 ## 更新记录
 
+- **0.1.1**：review、检查后的任务可以存成 `docs/plans/` 下的复选框清单，做完一条勾一条，全部勾完后删除
 - **0.1.0**：首个版本

@@ -57,9 +57,10 @@ const RULES_BLOCK =`${RULES_START}
 - 需求和功能是同一个文件：需求阶段写进 \`docs/specs/\` 并标 \`status: planned\`，做完改成 \`shipped\` 并把内容改成实际行为。
 - 不写工作总结、改动说明、分析报告：这些写进 commit message 或直接在回复里说。
 - 计划写在 \`docs/plans/\`，完成后把结论并入 spec 或架构文档，然后删除计划文件。
+- review 或检查后现在就要逐条处理的任务，用户要求存进项目时，写成 \`docs/plans/\` 下的复选框清单，做完一条勾一条，全部勾完后删除。
 - 改代码让文档失效时，同一次提交里改文档。
 - 代码里能看出来的（参数、字段、目录结构）不写进文档。
-- Bug 和任务提 issue，不写进文档。
+- 暂时不做的 Bug 和任务提 issue，不写进文档，也不留在任务清单里。
 - 更新日志只有一份 \`CHANGELOG.md\`：只写用户能感知的变化，按版本分 新增 / 变更 / 修复 / 移除，同主题并进已有条目，已发布的版本不再改动。
 - 改完文档运行 \`node scripts/check-docs.mjs --index\` 更新索引，再运行 \`node scripts/check-docs.mjs --check\`。
 ${RULES_END}`;
